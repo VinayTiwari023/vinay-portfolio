@@ -97,6 +97,30 @@ import tazaloNotificationImg from "../assets/projects/tazalotask/notification.pn
 import tazaloAdminImg from "../assets/projects/tazalotask/PlatformAdministration.png";
 import tazaloAdmin2Img from "../assets/projects/tazalotask/PlatformAdministration2.png";
 
+// Freelance Client System Assets (Tazalo Medico)
+import medicoCoverImg from "../assets/projects/tazalo-medico/Tazalo_Medico_Pharmacy_ERP_Banner.png";
+import medicoLoginImg from "../assets/projects/tazalo-medico/Login.png";
+import medicoForgotPasswordImg from "../assets/projects/tazalo-medico/forgotpassword.png";
+import medicoDashImg from "../assets/projects/tazalo-medico/dash.png";
+import medicoDash1Img from "../assets/projects/tazalo-medico/dash1.png";
+import medicoNavImg from "../assets/projects/tazalo-medico/navigation.png";
+import medicoSalesImg from "../assets/projects/tazalo-medico/SalesAndBilling.png";
+import medicoPosImg from "../assets/projects/tazalo-medico/salesAndbillingAdd.png";
+import medicoPurchaseImg from "../assets/projects/tazalo-medico/PurchaseInward.png";
+import medicoPurchaseAddImg from "../assets/projects/tazalo-medico/PurchaseInwardAdd.png";
+import medicoPurchaseDetailImg from "../assets/projects/tazalo-medico/PurchaseInwardDetailedView.png";
+import medicoInventoryImg from "../assets/projects/tazalo-medico/InventoryAndBatches.png";
+import medicoInventoryDetailImg from "../assets/projects/tazalo-medico/InventoryAndBatchesDetailedView.png";
+import medicoMastersImg from "../assets/projects/tazalo-medico/Masters.png";
+import medicoAddMedicineImg from "../assets/projects/tazalo-medico/AddMedicine.png";
+import medicoMedicineDetailImg from "../assets/projects/tazalo-medico/MedicineDetail.png";
+import medicoCustomerMasterImg from "../assets/projects/tazalo-medico/CustomerMaster.png";
+import medicoAddCustomerImg from "../assets/projects/tazalo-medico/AddCustomer.png";
+import medicoSupplierMasterImg from "../assets/projects/tazalo-medico/SupplierMaster.png";
+import medicoAddSupplierImg from "../assets/projects/tazalo-medico/AddSupplier.png";
+import medicoProfileImg from "../assets/projects/tazalo-medico/profilepage.png";
+import medicoThemeImg from "../assets/projects/tazalo-medico/ApperanceTheame.png";
+
 // Open Source Showcase Assets (Enterprise WMS Flutter)
 import openWmsCoverImg from "../assets/projects/openwms/cover.jpg";
 import openWmsLoginImg from "../assets/projects/openwms/login.png";
@@ -733,13 +757,94 @@ export const freelanceProjects = [
     licenseText: "Proprietary Enterprise Client Architecture · QA Verified (49 Tests)",
     isFreelance: true,
     isProtected: true
+  },
+  {
+    id: "tazalo-medico",
+    number: "11",
+    organization: "Tazalo (tazalo.in)",
+    organizationType: "freelance",
+    title: "Tazalo Medico",
+    subtitle: "Enterprise Pharmacy ERP, POS Billing & Batch Inventory System",
+    status: "CONFIDENTIAL CLIENT SYSTEM",
+    statusType: "freelance",
+    statusLabel: "Confidential Enterprise Client Architecture",
+    domain: "Healthcare Retail ERP, POS Billing & Inventory Control",
+    tagline:
+      "Pharmacy ERP and POS billing application uniting real-time financial metrics, batch-aware checkout, supplier purchase inwarding, and expiry health monitoring in Material 3.",
+    overview:
+      "Tazalo Medico is a medical store ERP and Point-of-Sale (POS) billing application engineered with Flutter and Dart for retail pharmacies and pharmaceutical distributors. Built on Feature-First Clean Architecture with BLoC/Cubit, it addresses fragmented batch tracking, unmonitored medicine expiry losses, and slow checkout flows through batch-level valuation, non-expired stock selection at POS, multi-unit packaging conversions, supplier inwarding, and live financial dashboards formatted in Indian Rupee (en_IN). Features dual session handling with Bearer tokens and persistent PHPSESSID cookies alongside 8 Material 3 color presets.",
+    architecture:
+      "Feature-First Clean Architecture powered by Flutter BLoC / Cubit, Equatable immutable states, and GetIt dependency injection. Strict separation between Presentation (Material 3 UI, ThemeCubit & semantic health tokens), Domain (pure Dart entities & repository contracts), and Data (Dio ApiClient with Bearer interceptor, CookieJar/PHPSESSID persistence, and typed Failure error mapping).",
+    capabilities: [
+      "Executive Command Center KPIs: today's & monthly sales, purchases, dues, and stock value (excl. GST)",
+      "Inventory Health Radar flagging out-of-stock, low stock (<= 20), expiring soon (<= 90 days), and expired batches",
+      "Interactive 7-day sales momentum chart (fl_chart) toggling between Bar and Smooth Area modes",
+      "Batch-aware POS billing terminal with non-expired stock filtering and ad-hoc custom OTC item entry",
+      "Multi-unit packaging conversions (Strip, Box, Carton, Base Unit) with per-line GST calculation",
+      "Multi-mode payment settlement (Cash, UPI, Card, Due) and digital sale receipt bottom sheets",
+      "Purchase inwarding ledger supporting batch creation, expiry assignment, and payable tracking",
+      "Dual inventory presentation (Individual Batches vs. Grouped by Medicine) with margin % valuation",
+      "Server-side DataTables pagination with 350ms debounced search for medicines, suppliers, and customers",
+      "Regulatory drug schedule tracking (G, H, H1, X), HSN codes, GST slabs, and GSTIN registries",
+      "Dual session security: Bearer access tokens with persistent PHPSESSID cookie management",
+      "Dynamic Material 3 theming with Light/Dark/System modes, 8 color presets, and semantic health tokens",
+      "Automated test suite with 38 passing unit & widget tests across core ERP and POS workflows"
+    ],
+    technologies: [
+      "Flutter",
+      "Dart",
+      "BLoC / Cubit",
+      "Clean Architecture",
+      "Feature-First",
+      "GetIt (DI)",
+      "Dio & CookieJar",
+      "Equatable",
+      "FL Chart",
+      "Material 3 Design",
+      "SharedPreferences",
+      "Google Fonts",
+      "flutter_animate",
+      "intl (en_IN)"
+    ],
+    engineeringFocus:
+      "Preventing expiry losses through granular batch health modeling, keeping POS checkouts fast with non-expired stock selection, reducing API load via 350ms debounced DataTables pagination, and ensuring predictable rebuilds via Equatable BLoC states.",
+    hardware:
+      "Dual Auth Session (Bearer Token + PHPSESSID CookieJar), REST API (form-urlencoded), Material 3 Semantic Health Tokens",
+    mainImage: medicoCoverImg,
+    gallery: [
+      { img: medicoCoverImg, label: "System Overview & Showcase Preview" },
+      { img: medicoLoginImg, label: "Login Screen & Brand Panel" },
+      { img: medicoForgotPasswordImg, label: "Password Recovery Flow" },
+      { img: medicoDashImg, label: "Dashboard Bento & KPIs" },
+      { img: medicoDash1Img, label: "7-Day Sales & Leaderboard" },
+      { img: medicoNavImg, label: "Navigation Shell" },
+      { img: medicoSalesImg, label: "Sales Invoice Ledger" },
+      { img: medicoPosImg, label: "POS Billing Terminal" },
+      { img: medicoPurchaseImg, label: "Purchase Inward Ledger" },
+      { img: medicoPurchaseAddImg, label: "New Purchase Inward Form" },
+      { img: medicoPurchaseDetailImg, label: "Purchase Invoice Details" },
+      { img: medicoInventoryImg, label: "Batch & Inventory Workspace" },
+      { img: medicoInventoryDetailImg, label: "Batch Details & Valuation" },
+      { img: medicoMastersImg, label: "Masters Workspace Hub" },
+      { img: medicoAddMedicineImg, label: "Add / Edit Medicine Master" },
+      { img: medicoMedicineDetailImg, label: "Medicine Detail Inspection" },
+      { img: medicoCustomerMasterImg, label: "Customer Master Directory" },
+      { img: medicoAddCustomerImg, label: "Add / Edit Customer Form" },
+      { img: medicoSupplierMasterImg, label: "Supplier Master Directory" },
+      { img: medicoAddSupplierImg, label: "Add / Edit Supplier Form" },
+      { img: medicoProfileImg, label: "Store Profile & Account Details" },
+      { img: medicoThemeImg, label: "Appearance & Theme Customizer" }
+    ],
+    licenseText: "Proprietary Enterprise Client Architecture · QA Verified (38 Tests)",
+    isFreelance: true,
+    isProtected: true
   }
 ];
 
 export const openSourceProjects = [
   {
     id: "enterprise-wms-showcase",
-    number: "11",
+    number: "12",
     organization: "Open Source Community",
     organizationType: "open-source",
     title: "Enterprise WMS",
@@ -817,7 +922,7 @@ export const openSourceProjects = [
   },
   {
     id: "hrms-ai-assistant",
-    number: "12",
+    number: "13",
     organization: "Open Source Community",
     organizationType: "open-source",
     title: "HRMS AI Assistant",
@@ -917,7 +1022,7 @@ export const openSourceProjects = [
   }
 ];
 
-// Combined list of all 12 projects
+// Combined list of all 13 projects
 export const allProjects = [...currentProjects, ...previousProjects, ...freelanceProjects, ...openSourceProjects];
 
 // Default export for backwards compatibility
